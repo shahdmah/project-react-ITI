@@ -1,0 +1,31 @@
+/* src/assets/styles/ServiceDetails.css */
+.details-image{
+  max-height: 520px;
+  object-fit: cover;
+  width: 100%;
+}
+.service-details {
+  background-color: #f0f4f8;
+  padding: 50px 20px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.service-details h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #0b132b;
+}
+
+.service-details .service-img {
+  max-width: 500px;
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.service-details .service-desc {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #333;
+}

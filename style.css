@@ -1,0 +1,52 @@
+/* src/assets/styles/global.css */
+
+/* ألوان/متغيرات عامة */
+:root{
+  --brand: #38bdf8;       /* لون أساسي */
+  --bg-soft: #f0f4f8;     /* خلفية صفحات داخلية */
+}
+
+/* جسم الصفحة */
+html, body, #root {
+  height: 100%;
+}
+body {
+  background: #e6eff8; /* خلفية عامة للـHome */
+}
+
+/* حاوية الصفحات الداخلية (Services/Booking/Contact/Details) */
+.page-content{
+  background: var(--bg-soft);
+  min-height: 80vh;
+  padding: 110px 20px 40px; /* 110px عشان نبعد عن الـNavbar */
+}
+
+/* عناوين موحدة */
+.section-title{
+  color: #4f46e5;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+/* كروت الخدمات (ظهور تدريجي) */
+.service-card{
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all .6s ease;
+}
+.service-card.show{
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* أزرار عامة */
+.btn-brand {
+  background: var(--brand);
+  border: none;
+  color: #06223a;
+  font-weight: 600;
+}
+.btn-brand:hover{
+  filter: brightness(.95);
+}
